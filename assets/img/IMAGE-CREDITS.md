@@ -44,6 +44,7 @@ Replace with Atlas project photography when available.
 | `guide-tile-trends-2027.webp` | `hOnm8Z0rtLA` | immo RENOVATION ([@immorenovation](https://unsplash.com/@immorenovation)) | /guides/tile-trends-2027/ (sourced December 2026, cropped to remove a non-US outlet) |
 | `guide-bathroom-ideas-lehigh-valley.webp` | `7Z2OTozIY_0` | Clay Banks ([@claybanks](https://unsplash.com/@claybanks)) | /guides/bathroom-remodel-ideas-lehigh-valley/ (sourced December 2026) |
 | `guide-window-seat-banquette.webp` | `aLL3IOn2LNU` | Clay Banks ([@claybanks](https://unsplash.com/@claybanks)) | /guides/window-seat-banquette-ideas/ (sourced December 2026, cropped to remove a branded utensil crock) |
+| `guide-home-bar-butlers-pantry.webp` | `cf3-Z2mPoNM` | Salvo Media LLC ([@salvomedia](https://unsplash.com/@salvomedia)) | /guides/home-bar-butlers-pantry-holiday-hosting/ (sourced December 2026) |
 | `kitchen-palmer-township-hero.webp` | `1by_GbwEMwc` | Clay Elliot ([@ibidsy](https://unsplash.com/@ibidsy)) | /services/kitchen/palmer-township/ (sourced October 2026) |
 | `bathroom-palmer-township-hero.webp` | `ZDB00w2d5hY` | Smart Renovations ([@smartrenovationscanada](https://unsplash.com/@smartrenovationscanada)) | /services/bathroom/palmer-township/ (sourced October 2026) |
 | `basement-palmer-township-hero.webp` | `Tb4bUf6z9gI` | Point3D Commercial Imaging Ltd. ([@3dottawa](https://unsplash.com/@3dottawa)) | /services/basement/palmer-township/ (sourced October 2026) |
